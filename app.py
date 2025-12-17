@@ -45,13 +45,10 @@ model = load_model()
 # Real class names (replace generic names)
 # ----------------------------------
 REAL_CLASSES = [
-    "Acne and Rosacea Photos",
+
     "Eczema Photos",
-    "Psoriasis pictures Lichen Planus and related diseases",
-    "Melanoma Skin Cancer Nevi and Moles",
-    "Warts Molluscum and other Viral Infections",
-    "Seborrheic Keratoses and other Benign Tumors",
-    "Tinea Ringworm Candidiasis and other Fungal Infections"
+    'Nail Fungus and other Nail Disease',
+    'Warts Molluscum and other Viral Infections'
 ]
 
 # Load class names dynamically if JSON exists, otherwise use real class names
